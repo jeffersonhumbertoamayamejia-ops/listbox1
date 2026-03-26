@@ -1,0 +1,16 @@
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\bin\Debug\net10.0-windows\listbox.exe
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\bin\Debug\net10.0-windows\listbox.deps.json
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\bin\Debug\net10.0-windows\listbox.runtimeconfig.json
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\bin\Debug\net10.0-windows\listbox.dll
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\bin\Debug\net10.0-windows\listbox.pdb
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\obj\Debug\net10.0-windows\listbox.Form1.resources
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\obj\Debug\net10.0-windows\listbox.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\obj\Debug\net10.0-windows\listbox.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\obj\Debug\net10.0-windows\listbox.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\obj\Debug\net10.0-windows\listbox.AssemblyInfo.cs
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\obj\Debug\net10.0-windows\listbox.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\obj\Debug\net10.0-windows\listbox.dll
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\obj\Debug\net10.0-windows\refint\listbox.dll
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\obj\Debug\net10.0-windows\listbox.pdb
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\obj\Debug\net10.0-windows\listbox.genruntimeconfig.cache
+C:\Users\Admin\Desktop\ITEC\I PARCIAL\Programacion\listbox\obj\Debug\net10.0-windows\ref\listbox.dll
